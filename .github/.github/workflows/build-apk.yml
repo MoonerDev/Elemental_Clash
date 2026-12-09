@@ -31,7 +31,7 @@ jobs:
 
       - name: Extrair projeto
         run: |
-          unzip -q ElementalClash_Projeto_Android.zip
+          unzip -q ElementalClash_Projeto_Android_v2.zip
           cd ElementalClash
           gradle assembleDebug
 
