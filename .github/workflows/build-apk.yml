@@ -31,7 +31,7 @@ jobs:
 
       - name: Extract and configure project
         run: |
-          unzip -q ElementalClash_Projeto_Android.zip
+          unzip -q ElementalClash_Projeto_Android_3.zip
           cd ElementalClash
           python3 -c "from pathlib import Path; p=Path('app/build.gradle'); s=p.read_text(); s=s.replace('android {', \"android {\\n    compileOptions {\\n        sourceCompatibility JavaVersion.VERSION_17\\n        targetCompatibility JavaVersion.VERSION_17\\n    }\\n    kotlinOptions {\\n        jvmTarget = '17'\\n    }\", 1); p.write_text(s)"
           gradle assembleDebug
